@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Админ-панель — Balabol.tv</title><link rel="stylesheet" href="../css/style.css">
+  <script src="admin.js" defer></script>
+</head>
+<body>
+  <header class="site-header"><div class="container nav"><a class="brand" href="../index.html">Balabol<span>.tv</span></a><nav><a href="../index.html">На сайт</a><a href="../pages/about.html">О проекте</a></nav></div></header>
+  <main class="admin-wrap">
+    <section class="admin-card">
+      <span class="eyebrow blue">УПРАВЛЕНИЕ ПОРТАЛОМ</span>
+      <h1>Админ-панель</h1>
+      <p>Создание новостных публикаций для главной страницы Balabol.tv.</p>
+      <div class="notice"><div class="notice-icon">!</div><div><h3>Демонстрационный режим</h3><p>Публикации сохраняются только в браузере на этом устройстве. Это пока не общая онлайн-база и не защищённая система входа.</p></div></div>
+      <form id="post-form">
+        <div class="field"><label for="title">Заголовок новости</label><input id="title" name="title" maxlength="90" required placeholder="Например: В Дримвиле открывается новый парк"></div>
+        <div class="field"><label for="category">Категория</label><select id="category" name="category"><option>НОВОСТИ</option><option>СОБЫТИЯ</option><option>ГОРОД</option><option>ОБЪЯВЛЕНИЯ</option><option>ИНТЕРВЬЮ</option></select></div>
+        <div class="field"><label for="body">Текст публикации</label><textarea id="body" name="body" maxlength="1200" required placeholder="Напиши текст новости..."></textarea></div>
+        <div class="admin-actions"><button class="admin-button" type="submit">Опубликовать в демо-ленту</button><button class="admin-button secondary" type="reset">Очистить форму</button></div>
+        <div id="status" class="status" role="status" aria-live="polite"></div>
+      </form>
+      <div class="admin-list"><h2>Сохранённые публикации</h2><div id="saved-posts"><p class="hint">Пока публикаций нет.</p></div></div>
+    </section>
+    <p class="hint" style="text-align:center;margin:18px 0">Balabol.tv · Дримвиль</p>
+  </main>
+</body>
+</html>
